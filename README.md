@@ -2,7 +2,7 @@
 
 Proyek analisis data end-to-end (Data Preparation, EDA, Visualisasi, Machine Learning opsional, dan Dashboard Streamlit) untuk memahami faktor-faktor yang berkaitan dengan pembatalan pemesanan hotel.
 
-**Dashboard online:** [GANTI_DENGAN_LINK_STREAMLIT]
+**Dashboard online:** https://hotel-booking-demandgdg.streamlit.app/
 
 ## Dataset
 
